@@ -34,10 +34,7 @@ The CPU understands sixteen instructions:
 - Store to memory
 - Halt the CPU
 
-Every instruction fits into one 16-bit word:
-
-The complete binary specification is available in
-[CPU/ISA.md](CPU/ISA.md).
+Every instruction fits into one 16-bit word. The complete binary specification is available in [CPU/ISA.md](CPU/ISA.md).
 
 ## Memory and devices
 
